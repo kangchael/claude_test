@@ -33,12 +33,12 @@ export function HomeVariation() {
       </div>
 
       <div className={styles.searchbarRow}>
-        <Searchbar label="여름 휴가 이벤트를 알려드려요" />
+        <Searchbar label="여름 휴가 이벤트 알려드려요" />
       </div>
 
       <section className={styles.bannerSection} aria-label="프로모션 배너">
         <Banner
-          caption="선착순 한정"
+          caption="선착순 한정!"
           title="여름 적금 가입하고 금리 혜택 받기"
           currentIndex={bannerIndex}
           total={3}
@@ -49,8 +49,8 @@ export function HomeVariation() {
       <nav className={styles.categorySection} aria-label="빠른 메뉴">
         <Category>
           <CategoryItem icon="id-card" label="운전면허증" />
-          <CategoryItem icon="id-card" label="내 적금" />
-          <CategoryItem icon="id-card" label="해외 환전" />
+          <CategoryItem label="내 적금" />
+          <CategoryItem label="해외 환전" />
         </Category>
       </nav>
 
