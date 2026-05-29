@@ -1,50 +1,86 @@
 {
-  "_설명": "Figma Code Connect 매핑. Claude Code에서 get_code_connect_suggestions 실행 후 자동 생성됨.",
+  "_설명": "Figma Code Connect 매핑. Figma 노드 ID ↔ 코드 컴포넌트 양방향 참조용.",
+  "_파일키": "vUqgV0DOEvExQaaoGH6HgL",
   "mappings": {
+    "19:5746": {
+      "component": "StatusBar",
+      "path": "src/components/ui/StatusBar/StatusBar.tsx",
+      "figmaTsx": "src/components/ui/StatusBar/StatusBar.figma.tsx"
+    },
+    "19:5725": {
+      "component": "TopNav",
+      "path": "src/components/ui/TopNav/TopNav.tsx",
+      "figmaTsx": "src/components/ui/TopNav/TopNav.figma.tsx"
+    },
     "19:5449": {
       "component": "Searchbar",
-      "path": "src/components/ui/Searchbar/Searchbar.tsx"
+      "path": "src/components/ui/Searchbar/Searchbar.tsx",
+      "figmaTsx": "src/components/ui/Searchbar/Searchbar.figma.tsx"
+    },
+    "19:5658": {
+      "component": "Banner",
+      "path": "src/components/ui/Banner/Banner.tsx",
+      "figmaTsx": "src/components/ui/Banner/Banner.figma.tsx"
+    },
+    "172:695": {
+      "component": "BannerImage",
+      "path": "src/components/ui/BannerImage/BannerImage.tsx",
+      "figmaTsx": "src/components/ui/BannerImage/BannerImage.figma.tsx"
+    },
+    "19:5426": {
+      "component": "Category",
+      "path": "src/components/ui/Category/Category.tsx",
+      "figmaTsx": "src/components/ui/Category/Category.figma.tsx"
     },
     "19:5154": {
       "component": "Card",
       "path": "src/components/ui/Card/Card.tsx",
-      "props": { "variant": "lg" }
+      "props": { "variant": "lg" },
+      "figmaTsx": "src/components/ui/Card/Card.figma.tsx"
     },
     "19:5253": {
       "component": "Card",
       "path": "src/components/ui/Card/Card.tsx",
-      "props": { "variant": "sm" }
+      "props": { "variant": "sm" },
+      "figmaTsx": "src/components/ui/Card/Card.figma.tsx"
     },
     "33:261": {
       "component": "Thumbnail",
       "path": "src/components/ui/Thumbnail/Thumbnail.tsx",
-      "props": { "variant": "default" }
+      "props": { "variant": "default" },
+      "figmaTsx": "src/components/ui/Thumbnail/Thumbnail.figma.tsx"
     },
     "33:278": {
       "component": "Thumbnail",
       "path": "src/components/ui/Thumbnail/Thumbnail.tsx",
-      "props": { "variant": "avatar" }
+      "props": { "variant": "avatar" },
+      "figmaTsx": "src/components/ui/Thumbnail/Thumbnail.figma.tsx"
     },
     "33:277": {
       "component": "Thumbnail",
       "path": "src/components/ui/Thumbnail/Thumbnail.tsx",
-      "props": { "variant": "photo" }
+      "props": { "variant": "photo" },
+      "figmaTsx": "src/components/ui/Thumbnail/Thumbnail.figma.tsx"
     },
     "19:5158": {
       "component": "Divider",
-      "path": "src/components/ui/Divider/Divider.tsx"
+      "path": "src/components/ui/Divider/Divider.tsx",
+      "figmaTsx": "src/components/ui/Divider/Divider.figma.tsx"
     },
-    "19:5658": {
-      "component": "Banner",
-      "path": "src/components/ui/Banner/Banner.tsx"
+    "19:5580": {
+      "component": "Bottom",
+      "path": "src/components/ui/Bottom/Bottom.tsx",
+      "figmaTsx": "src/components/ui/Bottom/Bottom.figma.tsx"
     },
-    "172:695": {
-      "component": "BannerImage",
-      "path": "src/components/ui/BannerImage/BannerImage.tsx"
+    "19:5108": {
+      "component": "BottomNav",
+      "path": "src/components/ui/Bottom/BottomNav/BottomNav.tsx",
+      "figmaTsx": "src/components/ui/Bottom/BottomNav/BottomNav.figma.tsx"
     },
-    "19:5725": {
-      "component": "TopNav",
-      "path": "src/components/ui/TopNav/TopNav.tsx"
+    "19:4946": {
+      "component": "Fab",
+      "path": "src/components/ui/Bottom/Fab/Fab.tsx",
+      "figmaTsx": "src/components/ui/Bottom/Fab/Fab.figma.tsx"
     }
   }
 }
